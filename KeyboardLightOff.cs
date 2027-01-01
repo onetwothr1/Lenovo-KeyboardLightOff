@@ -105,7 +105,7 @@ public static class Runner
         // without "auto" give no way to tell the two apart, so they are not watched.
         if (light.Kind != Kind.Auto) return 0;
         int again = 0;
-        for (int i = 0; i < 120; i++)
+        for (int i = 0; i < 60; i++)
         {
             sleep(1000);
             if (light.Level() == Backlight.AutoLevel && light.TurnOff()) again++;

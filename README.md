@@ -30,7 +30,7 @@ To remove it, double-click `uninstall.cmd`.
 
 - Runs at full boot, Fast Startup, resume from hibernation, and sign-in. It does not run when waking from ordinary sleep.
 - The light can stay on for some seconds while Windows starts.
-- On keyboards with "auto", it watches for 2 minutes and turns the light off again if "auto" comes back. Low or high that you choose yourself is left alone.
+- On keyboards with "auto", it watches for 1 minute and turns the light off again if "auto" comes back. Low or high that you choose yourself is left alone.
 - Then it exits. Fn+Space keeps working as usual. Signing in turns the light off once more.
 - It does not use the network. The only file it writes is `log.txt` in `C:\Program Files\KeyboardLightOff`.
 

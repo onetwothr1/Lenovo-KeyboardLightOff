@@ -19,7 +19,7 @@ It needs Windows 10 or 11 and Lenovo's power driver (usually already installed).
 
 ## Install
 
-1. Download the zip and extract it.
+1. [Download the zip](https://github.com/onetwothr1/Lenovo-KeyboardLightOff/releases/tag/v0.1.0) and extract it.
 2. Double-click `install.cmd` and allow administrator access.
 
 Windows may warn about a file from the internet. There is no ready-made exe in the zip: the installer builds the program from `KeyboardLightOff.cs` with the compiler included in Windows, so you can read everything it runs.

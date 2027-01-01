@@ -2,7 +2,7 @@
 
 Turns the keyboard backlight off when your Lenovo laptop starts.
 
-Some Lenovo laptops switch the keyboard backlight on at every boot and offer no setting to stop it. This small tool does what pressing Fn+Space would do, automatically, usually before you sign in.
+Some Lenovo laptops switch the keyboard backlight on at every boot and offer no setting to stop it. This small tool does what pressing Fn+Space would do, automatically, before you sign in.
 
 ## Supported laptops
 
